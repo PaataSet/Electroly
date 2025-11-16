@@ -1,0 +1,65 @@
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh; /* or 100vh for older browsers */
+}
+
+header {
+  outline: solid red 1px;
+  width: 1440px;
+  height: 100px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+}
+
+.Logo {
+  height: 50px;
+  margin: 25px;
+}
+
+ul {
+  display: flex;
+}
+
+li {
+  margin: 0 30px;
+}
+
+main {
+  outline: solid red 1px;
+  width: 1440px;
+  margin: 0 auto;
+  flex-grow: 1;
+}
+
+section {
+  outline: solid blue 1px;
+  padding: 25px;
+  display: flex;
+  justify-content: space-around;
+}
+
+.div-text {
+  outline: solid yellow 1px;
+  width: 600px;
+}
+
+.div-photo {
+  outline: solid yellow 1px;
+  background-color: grey;
+  width: 600px;
+}
+
+footer {
+  outline: solid red 1px;
+  width: 1440px;
+  margin: 0 auto;
+  height: 100px;
+}
+
+.about-us {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
