@@ -6,15 +6,16 @@ body {
 
 header {
   outline: solid red 1px;
-  width: 1440px;
-  height: 100px;
+  width: 1200px;
+  height: auto;
   margin: 0 auto;
   display: flex;
   align-items: center;
+  justify-content: center;
 }
 
 .Logo {
-  height: 50px;
+  height: 300px;
   margin: 25px;
 }
 
@@ -28,12 +29,18 @@ li {
 
 main {
   outline: solid red 1px;
-  width: 1440px;
+  width: 1200px;
   margin: 0 auto;
   flex-grow: 1;
+
+  font-family: "Noto Sans Georgian", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
 }
 
 section {
+  height: 300px;
   outline: solid blue 1px;
   padding: 25px;
   display: flex;
@@ -42,20 +49,23 @@ section {
 
 .div-text {
   outline: solid yellow 1px;
-  width: 600px;
+  width: 500px;
 }
 
 .div-photo {
   outline: solid yellow 1px;
   background-color: grey;
-  width: 600px;
+  width: 500px;
 }
 
 footer {
   outline: solid red 1px;
-  width: 1440px;
+  width: 1200px;
   margin: 0 auto;
   height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .about-us {
